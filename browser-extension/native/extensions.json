@@ -1,0 +1,18 @@
+{
+  "extensions": {
+    "sherlock_manager": {
+      "name": "SherLock Manager (built-in)",
+      "permissions": [
+        "get_vault_info",
+        "unlock_vault",
+        "lock_vault",
+        "fetch_credentials",
+        "save_credentials",
+        "generate_password"
+      ],
+      "approved": true,
+      "hash": "53e8c589b877da56c272cf7b0c8448cde0876ae8279c44b8d98ca1f573bbc3b9",
+      "last_active": null
+    }
+  }
+}
